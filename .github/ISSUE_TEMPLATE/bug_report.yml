@@ -1,0 +1,53 @@
+name: Bug report
+description: A RetiPie SDK call doesn't work as documented.
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Check the [docs](https://docs.retipie.com/sdk) first. For a security problem, don't open an issue; follow the [security policy](https://github.com/RetiPie/retipie-sdk/security/policy).
+  - type: dropdown
+    id: engine
+    attributes:
+      label: Engine
+      options:
+        - Unity
+        - Godot
+        - HTML5 / JavaScript
+    validations:
+      required: true
+  - type: input
+    id: sdk-version
+    attributes:
+      label: SDK version
+      placeholder: "1.0.0"
+    validations:
+      required: true
+  - type: input
+    id: engine-version
+    attributes:
+      label: Engine version
+      placeholder: "Unity 6000.0.30f1, Godot 4.4.1"
+  - type: input
+    id: where
+    attributes:
+      label: Where it happens
+      description: The RetiPie app (with phone model), the preview in RetiPie Slice, or a browser.
+  - type: textarea
+    id: what-happened
+    attributes:
+      label: What happened
+      description: What you expected, and what happened instead.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      description: The SDK calls you make and when you make them. A small code sample helps most.
+  - type: textarea
+    id: logs
+    attributes:
+      label: Console output
+      description: Errors from the browser console or the engine log.
+      render: text

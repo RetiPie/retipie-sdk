@@ -1,0 +1,23 @@
+{
+	"name": "com.retipie.sdk",
+	"displayName": "RetiPie SDK",
+	"version": "1.0.0",
+	"unity": "2022.3",
+	"description": "Official RetiPie SDK for Unity Web (WebGL) games: game lifecycle, leaderboards and analytics. The ads API is included, but RetiPie doesn't show ads yet.",
+	"keywords": ["retipie", "webgl", "html5", "leaderboards", "analytics", "ads"],
+	"license": "MIT",
+	"documentationUrl": "https://docs.retipie.com/guides/unity-webgl-export",
+	"changelogUrl": "https://github.com/RetiPie/retipie-sdk/blob/main/CHANGELOG.md",
+	"licensesUrl": "https://github.com/RetiPie/retipie-sdk/blob/main/LICENSE",
+	"author": {
+		"name": "RetiPie",
+		"url": "https://retipie.com"
+	},
+	"samples": [
+		{
+			"displayName": "QuickStart",
+			"description": "Example script: leaderboard, loading and gameplay events, score submission, pause handling and a rewarded-ad revive (ads aren't live yet)",
+			"path": "Samples~/QuickStart"
+		}
+	]
+}

@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: RetiPie docs
+    url: https://docs.retipie.com
+    about: Setup guides for Unity, Godot and HTML5, the SDK reference and the game requirements.
+  - name: Report a security problem
+    url: https://github.com/RetiPie/retipie-sdk/security/policy
+    about: Report vulnerabilities privately, not in a public issue.

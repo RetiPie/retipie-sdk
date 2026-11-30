@@ -1,0 +1,21 @@
+name: Question or request
+description: Ask about the SDK, or suggest an improvement.
+labels: ["question"]
+body:
+  - type: dropdown
+    id: engine
+    attributes:
+      label: Engine
+      options:
+        - Unity
+        - Godot
+        - HTML5 / JavaScript
+        - Not engine-specific
+    validations:
+      required: true
+  - type: textarea
+    id: question
+    attributes:
+      label: Your question or request
+    validations:
+      required: true
